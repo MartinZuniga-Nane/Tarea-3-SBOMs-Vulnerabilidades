@@ -1,0 +1,66 @@
+[submodule "data/repos/docs"]
+	path = data/repos/docs
+	url = https://github.com/openclaw/docs.git
+[submodule "data/repos/openclaw"]
+	path = data/repos/openclaw
+	url = https://github.com/openclaw/openclaw.git
+[submodule "data/repos/openclaw-windows-node"]
+	path = data/repos/openclaw-windows-node
+	url = https://github.com/openclaw/openclaw-windows-node.git
+[submodule "data/repos/nix-openclaw"]
+	path = data/repos/nix-openclaw
+	url = https://github.com/openclaw/nix-openclaw.git
+[submodule "data/repos/clawhub"]
+	path = data/repos/clawhub
+	url = https://github.com/openclaw/clawhub.git
+[submodule "data/repos/openclaw.ai"]
+	path = data/repos/openclaw.ai
+	url = https://github.com/openclaw/openclaw.ai.git
+[submodule "data/repos/hermit"]
+	path = data/repos/hermit
+	url = https://github.com/openclaw/hermit.git
+[submodule "data/repos/community"]
+	path = data/repos/community
+	url = https://github.com/openclaw/community.git
+[submodule "data/repos/nix-steipete-tools"]
+	path = data/repos/nix-steipete-tools
+	url = https://github.com/openclaw/nix-steipete-tools.git
+[submodule "data/repos/lobster"]
+	path = data/repos/lobster
+	url = https://github.com/openclaw/lobster.git
+[submodule "data/repos/voice-community"]
+	path = data/repos/voice-community
+	url = https://github.com/openclaw/voice-community.git
+[submodule "data/repos/clawdinators"]
+	path = data/repos/clawdinators
+	url = https://github.com/openclaw/clawdinators.git
+[submodule "data/repos/caclawphony"]
+	path = data/repos/caclawphony
+	url = https://github.com/openclaw/caclawphony.git
+[submodule "data/repos/multipass"]
+	path = data/repos/multipass
+	url = https://github.com/openclaw/multipass.git
+[submodule "data/repos/openclaw-ansible"]
+	path = data/repos/openclaw-ansible
+	url = https://github.com/openclaw/openclaw-ansible.git
+[submodule "data/repos/trust"]
+	path = data/repos/trust
+	url = https://github.com/openclaw/trust.git
+[submodule "data/repos/casa"]
+	path = data/repos/casa
+	url = https://github.com/openclaw/casa.git
+[submodule "data/repos/.github"]
+	path = data/repos/.github
+	url = https://github.com/openclaw/.github.git
+[submodule "data/repos/flawd-bot"]
+	path = data/repos/flawd-bot
+	url = https://github.com/openclaw/flawd-bot.git
+[submodule "data/repos/clawgo"]
+	path = data/repos/clawgo
+	url = https://github.com/openclaw/clawgo.git
+[submodule "data/repos/homebrew-tap"]
+	path = data/repos/homebrew-tap
+	url = https://github.com/openclaw/homebrew-tap.git
+[submodule "data/repos/butter.bot"]
+	path = data/repos/butter.bot
+	url = https://github.com/openclaw/butter.bot.git
