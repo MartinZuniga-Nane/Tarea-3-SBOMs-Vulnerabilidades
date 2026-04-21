@@ -1,0 +1,8 @@
+.git
+.gitmodules
+data/repos
+data/results
+.venv
+__pycache__
+*.pyc
+.ipynb_checkpoints

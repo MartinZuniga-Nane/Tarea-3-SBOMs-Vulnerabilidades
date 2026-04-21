@@ -3,122 +3,112 @@
         {
             "url": "https://github.com/openclaw/docs.git",
             "path": "data/repos/docs",
-            "ref": "null"
-        },
-        {
-            "url": "https://github.com/openclaw/skills.git",
-            "path": "data/repos/skills",
-            "ref": "null"
-        },
-        {
-            "url": "https://github.com/openclaw/openclaw.git",
-            "path": "data/repos/openclaw",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/openclaw-windows-node.git",
             "path": "data/repos/openclaw-windows-node",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/nix-openclaw.git",
             "path": "data/repos/nix-openclaw",
-            "ref": "null"
+            "ref": null 
         },
         {
             "url": "https://github.com/openclaw/clawhub.git",
             "path": "data/repos/clawhub",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/openclaw.ai.git",
             "path": "data/repos/openclaw.ai",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/acpx.git",
             "path": "data/repos/acpx",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/hermit.git",
             "path": "data/repos/hermit",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/community.git",
             "path": "data/repos/community",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/nix-steipete-tools.git",
             "path": "data/repos/nix-steipete-tools",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/lobster.git",
             "path": "data/repos/lobster",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/voice-community.git",
             "path": "data/repos/voice-community",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/clawdinators.git",
             "path": "data/repos/clawdinators",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/caclawphony.git",
             "path": "data/repos/caclawphony",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/multipass.git",
             "path": "data/repos/multipass",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/openclaw-ansible.git",
             "path": "data/repos/openclaw-ansible",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/trust.git",
             "path": "data/repos/trust",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/casa.git",
             "path": "data/repos/casa",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/.github.git",
             "path": "data/repos/.github",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/flawd-bot.git",
             "path": "data/repos/flawd-bot",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/clawgo.git",
             "path": "data/repos/clawgo",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/homebrew-tap.git",
             "path": "data/repos/homebrew-tap",
-            "ref": "null"
+            "ref": null
         },
         {
             "url": "https://github.com/openclaw/butter.bot.git",
             "path": "data/repos/butter.bot",
-            "ref": "null"
+            "ref": null
         }
     ]
 }
